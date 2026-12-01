@@ -1,0 +1,39 @@
+/* Emberfall Vale — page chrome around the canvas. The game itself draws
+   everything on the canvas; this file only centers it on the page. */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #10160e;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+#game {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border: 3px solid #3a4a2e;
+  border-radius: 6px;
+  background: #1c2b1a;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+  cursor: crosshair;
+}
+
+#hint {
+  margin: 0;
+  color: #9db38a;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
